@@ -1,5 +1,5 @@
 # the-internet-UI-test-
-本项目基于开源网站 https://the-internet.herokuapp.com， 使用 **Python + Selenium + Pytest** 搭建的 UI 自动化测试框架。
+本项目基于开源网站 https://the-internet.herokuapp.com , 使用 **Python + Selenium + Pytest** 搭建的 UI 自动化测试框架。
 
 ## 功能覆盖
 - 登录
